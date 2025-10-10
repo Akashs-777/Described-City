@@ -1,0 +1,9 @@
+All the nav-links are working and redirected to the targeted pages or section .
+Search-bar is static but might get worked in few Days.
+Not connected to Db so no data is collected.
+This file contains links and details for the infor used for the project.
+Info used for giving description are from wikipedia and copilot.
+videos are from Instagram pages from no copyrights content users.
+Logo and name developed by me so no one carry any rights .
+for images they are downloaded from google with no-copyright claim on them.
+and dont'forget to join us ! 

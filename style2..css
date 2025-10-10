@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    border: border-box ;
+    font-family: "poppins",'Times New Roman', Times, serif;
+}
+.wrapper{
+    background: linear-gradient(90deg , #E07A5F,#F4F1DE,#81B29A);
+}
+h1{
+    color: #630606;
+    font-weight: bold;
+}
+h3{
+    color: #07668f;
+    font-weight: bold;
+    text-decoration: underline dashed #07668f;
+}
+h4{
+    color: #00296b;
+}
+.intro{
+    padding: 5px 15px 3px 15px;
+  height: auto;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+#event{
+    padding: 25px;
+}
+#event summary:hover{
+    cursor: pointer;
+    color: #f3f5f5ca ;
+    text-shadow: 5px 4px 3px;
+    
+}
+#event h2{
+    color: rgba(231, 7, 7, 0.775);
+}
+#event p{
+    color: #29b3ef;
+    font-weight: bold;
+}
+.content p{
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    flex: 1;
+}
+.intro video{
+    object-fit: cover;
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.2);
+    flex: 1;
+}
+.info-1{
+    padding: 25px;
+}
+
+.back{
+    position: fixed;
+    right: 0;
+}
+.back a{
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 5px 3px 7px ;
+    font-size: 1.5rem;
+}
